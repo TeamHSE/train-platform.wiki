@@ -70,7 +70,7 @@
   - `course_id` (string) – идентификатор курса, к которому будет добавлен модуль
   - `module_id` (string) – идентификатор удаляемого модуля
 - **Пример запроса**
-`DELETE /api/courses/26bda06d-bb5e-4b4b-91cb-6b05e4cfac2c /modules/26bda06d-bb5e-4b4b-91cb-6b05e4caac4c/delete `
+`DELETE /api/courses/26bda06d-bb5e-4b4b-91cb-6b05e4cfac2c/modules/26bda06d-bb5e-4b4b-91cb-6b05e4caac4c`
 
 - **Ответ:** `JSON-документ c идентификатором удаленного модуля и сообщением: `
 - **Пример ответа:**
