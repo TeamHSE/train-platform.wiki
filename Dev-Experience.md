@@ -31,11 +31,7 @@ git config core.hooksPath .git-hooks
 
 #### Стандартные
 <pre>
-<b><a href="#types">&lt;type&gt;</a></b></font>(<b><a href="#scopes">&lt;optional scope&gt;</a></b>): <b><a href="#description">&lt;description&gt;</a></b>
-<sub>empty separator line</sub>
-<b><a href="#body">&lt;optional body&gt;</a></b>
-<sub>empty separator line</sub>
-<b><a href="#footer">&lt;optional footer&gt;</a></b>
+<b><a href="#типы-коммитов">&lt;тип&gt;</a></b></font>(<b><a href="#контекст-scope">&lt;опциональный контекст&gt;</a></b>): <b><a href="#сообщение-коммита">&lt;описание изменения&gt;</a></b>
 </pre>
 
 #### Коммит слияния
