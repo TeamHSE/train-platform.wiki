@@ -29,7 +29,7 @@ git config core.hooksPath .git-hooks
 
 ### Форматы
 
-#### Стандартные
+#### Общий
 <pre>
 <b><a href="#типы-коммитов">&lt;тип&gt;</a></b></font>(<b><a href="#контекст-scope">&lt;опциональный контекст&gt;</a></b>): <b><a href="#сообщение-коммита">&lt;описание изменения&gt;</a></b> <b><a href="#issues-в-сообщении">&lt;номер GitHub Issue&gt;</a></b>
 </pre>
