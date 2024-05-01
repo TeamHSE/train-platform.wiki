@@ -16,6 +16,102 @@
 - Каждая ветка создается для решения конкретной задачи
 - Каждая программная функциональность должна быть протестирована исполнителем
 - При завершении работы с веткой необходимо создать Pull Request (PR) на извлечение изменений в ветку выше по ветвлению с удалением ветки, в которой работа окончена
+
+## Соглашение об именовании коммитов
+Источник: [Conventional Commit Messages](https://gist.github.com/qoomon/5dfcdf8eec66a051ecd85625518cfd13)
+
+### Форматы
+
+#### Стандартные
+<pre>
+<b><a href="#types">&lt;type&gt;</a></b></font>(<b><a href="#scopes">&lt;optional scope&gt;</a></b>): <b><a href="#description">&lt;description&gt;</a></b>
+<sub>empty separator line</sub>
+<b><a href="#body">&lt;optional body&gt;</a></b>
+<sub>empty separator line</sub>
+<b><a href="#footer">&lt;optional footer&gt;</a></b>
+</pre>
+
+#### Коммит слияния
+<pre>
+Merge branch '<b>&lt;branch name&gt;</b>'
+</pre>
+<sup>Follows default git merge message</sup>
+
+#### Отмена (revert) коммита 
+<pre>
+Revert "<b>&lt;reverted commit subject line&gt;</b>"
+</pre>
+<sup>Follows default git revert message</sup>
+
+#### Начальный коммит
+```
+init
+```
+
+#### Типы коммитов
+* `feat` Добавление или удаление функциональности
+* `fix` Исправление бага
+* `refactor` Рефакторинг/реструктуризация кода без изменения его поведения/логики
+    * `perf` Улучшение производительности
+* `style` Рестилизация/форматирование кожа
+* `test` Работа над тестами: добавление/удаление/изменение
+* `docs` Работа с документацией
+* `build` Работа с инструментами сборки: build tool, ci pipeline, dependencies, project version, ...
+* `ops` Работа с операционными инструментами: infrastructure, deployment, backup, recovery, ...
+* `chore` Прочие изменения: `.gitignore`, ...
+
+#### Индикатор важных изменений
+Важные изменения должны быть отмечены символом `!` перед `:` в сообщении: `feat(api)!: remove status endpoint`
+* Опционально
+
+#### Сообщение коммита
+* **Обязательная** часть коммита
+* Использовать **императивный** стиль, настоящее время: __"change"__, а не "changed" или "changes"
+  * Думать о написании сообщения, как `This commit will...` или`This commit should...`
+* Первая буква должна быть строчной
+* Без точки (`.`) в конце
+
+#### Примеры
+* ```
+  feat: add email notifications on new direct messages
+  ```
+* ```
+  feat(shopping cart): add the amazing button
+  ```
+* ```
+  feat!: remove ticket list endpoint
+
+  refers to JIRA-1337
+
+  BREAKING CHANGES: ticket enpoints no longer supports list all entites.
+  ```
+* ```
+  fix(api): handle empty message in request body
+  ```
+* ```
+  fix(api): fix wrong calculation of request body checksum
+  ```
+* ```
+  fix: add missing parameter to service call
+
+  The error occurred because of <reasons>.
+  ```
+* ```
+  perf: decrease memory footprint for determine uniqe visitors by using HyperLogLog
+  ```
+* ```
+  build: update dependencies
+  ```
+* ```
+  build(release): `bump version to 1.0.0
+  ```
+* ```
+  refactor: implement fibonacci number calculation as recursion
+  ```
+* ```
+  style: remove empty line
+  ```
+
 ## Порядок ветвления [GitFlow](https://www.atlassian.com/ru/git/tutorials/comparing-workflows/gitflow-workflow)
 
 Разделение веток:
